@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+models/*.pkl
+data/*.db
+data/sample_detected_events.csv
+.DS_Store
+
