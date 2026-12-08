@@ -1,5 +1,7 @@
 # 🛡️ SignalGuard
 
+![SignalGuard project banner](assets/banner.svg)
+
 **Explainable security anomaly detection for HTTP-style logs.** SignalGuard scores a synthetic traffic sample with an Isolation Forest model and transparent detection rules, then presents the results in a Streamlit dashboard.
 
 ![Python checks](https://github.com/Yash200730/signalguard-security-anomaly-detection/actions/workflows/ci.yml/badge.svg)

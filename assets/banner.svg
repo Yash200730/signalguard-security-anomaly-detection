@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">SignalGuard</title>
+  <desc id="desc">Explainable security anomaly detection, with a stylized risk chart and alert cards.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#142b42"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="0">
+      <stop stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#25435b" stroke-opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="72" cy="71" r="29" fill="#0e7490" opacity=".28"/>
+  <path d="M72 46 92 54v18c0 15-11 27-20 31-9-4-20-16-20-31V54z" fill="none" stroke="#67e8f9" stroke-width="4"/>
+  <path d="m63 72 7 7 13-16" fill="none" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <text x="118" y="81" fill="#f8fafc" font-family="Arial, sans-serif" font-size="44" font-weight="700">SignalGuard</text>
+  <text x="52" y="155" fill="#dbeafe" font-family="Arial, sans-serif" font-size="28" font-weight="600">Security signals, made explainable.</text>
+  <text x="52" y="196" fill="#94a3b8" font-family="Arial, sans-serif" font-size="18">Isolation Forest + transparent rules + analyst dashboard</text>
+  <rect x="52" y="242" width="155" height="38" rx="19" fill="#164e63"/>
+  <text x="74" y="267" fill="#a5f3fc" font-family="Arial, sans-serif" font-size="15" font-weight="700">PYTHON</text>
+  <rect x="222" y="242" width="155" height="38" rx="19" fill="#1e3a5f"/>
+  <text x="243" y="267" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="15" font-weight="700">STREAMLIT</text>
+  <rect x="392" y="242" width="111" height="38" rx="19" fill="#134e4a"/>
+  <text x="417" y="267" fill="#99f6e4" font-family="Arial, sans-serif" font-size="15" font-weight="700">SQLITE</text>
+  <rect x="680" y="53" width="470" height="254" rx="20" fill="#132238" stroke="#2a4661" stroke-width="2"/>
+  <text x="710" y="91" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="17" font-weight="700">RISK OVER TIME</text>
+  <line x1="710" y1="251" x2="1117" y2="251" stroke="#3c5871"/>
+  <line x1="710" y1="204" x2="1117" y2="204" stroke="#3c5871" stroke-dasharray="4 6"/>
+  <line x1="710" y1="157" x2="1117" y2="157" stroke="#3c5871" stroke-dasharray="4 6"/>
+  <path d="M710 229 750 220 790 225 830 199 870 211 910 142 950 198 990 183 1030 119 1070 171 1117 137" fill="none" stroke="url(#line)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1030" cy="119" r="8" fill="#fb923c" stroke="#132238" stroke-width="4"/>
+  <rect x="825" y="271" width="147" height="22" rx="11" fill="#78350f"/>
+  <text x="844" y="287" fill="#fed7aa" font-family="Arial, sans-serif" font-size="12" font-weight="700">ALERTS PRIORITIZED</text>
+</svg>
